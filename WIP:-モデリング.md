@@ -5,6 +5,7 @@
 
 
 - serviceoffice [営業所]
+
   - classroom　[教室]
   - course [授業]
 
