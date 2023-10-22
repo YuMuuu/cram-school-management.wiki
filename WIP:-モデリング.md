@@ -4,7 +4,7 @@
   - teacher [教師]
 
 - serviceoffice [営業所]
-　　- classroom　[教室]
+　　 - classroom　[教室]
 　　　　- course [授業]
 
 - calendar [カレンダー]
